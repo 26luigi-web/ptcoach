@@ -4988,7 +4988,7 @@ function NutrizioneTab({ client }) {
   );
 }
 
-function MedicoTab({ client, onUpdateClient }) {
+function NutrizioneTabLegacy({ client }) {
 
   // Fabbisogno proteico
   const protMin = peso > 0 ? Math.round(peso * 1.4) : null;
